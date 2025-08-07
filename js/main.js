@@ -1,0 +1,31 @@
+const uzTeam2025 = [
+  { id: 1, name: "Bunyod Egamkulov", position: "Opposite spiker", age: 19 },
+  { id: 2, name: "Bunyodbek Khosinov", position: "Opposite spiker", age: 24 },
+  { id: 3, name: "Umidjon Yuldashev", position: "Wing spiker", age: 23 },
+  { id: 6, name: "Sanjar Akhtamov", position: "Middle blocker", age: 24 },
+  { id: 7, name: "Azizbek Kuchkorov", position: "Middle blocker", age: 25 },
+  { id: 8, name: "Farrukh Khakimov", position: "Wing spiker", age: 23 },
+  { id: 9, name: "Fozil Khamroev", position: "Wing spiker", age: 25 },
+  { id: 10, name: "Khabibullokho Isamov", position: "Setter", age: 26 },
+  {
+    id: 11,
+    name: "Javokhir Khushvaktov",
+    position: "Middle blocker",
+    age: 24,
+  },
+  { id: 12, name: "Mukhammadali Rasulov", position: "Setter", age: 19 },
+  { id: 13, name: "Shokhrukh Temirov", position: "Libero", age: 20 },
+  { id: 14, name: "Umirbek Rakhimov", position: "Wing spiker", age: 22 },
+  { id: 15, name: "Islombek Karimov", position: "Opposite spiker", age: 21 },
+  { id: 16, name: "Oybek Tursunov", position: "Wing spiker", age: 22 },
+  { id: 17, name: "Zafarbek Nurmatov", position: "Middle blocker", age: 23 },
+  { id: 18, name: "Shahzod Akmalov", position: "Setter", age: 24 },
+  { id: 19, name: "Doston Abdullayev", position: "Libero", age: 21 },
+  { id: 20, name: "Abdulaziz Toirov", position: "Wing spiker", age: 20 },
+  { id: 21, name: "Bekzod Rashidov", position: "Middle blocker", age: 25 },
+  { id: 22, name: "Rustam Kadirov", position: "Setter", age: 23 },
+  { id: 23, name: "Sardor Nematov", position: "Opposite spiker", age: 22 },
+  { id: 24, name: "Shaxriyor Samadov", position: "Libero", age: 20 },
+];
+
+export default uzTeam2025;

@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@layer components {
+  .card {
+    @apply card bg-base-100 shadow-sm p-2;
+  }
+}
